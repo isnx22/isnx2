@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ISNX2 – Optimiza tu computadora</title>
+  <style>
+    body {margin:0;font-family:Arial, sans-serif;background:#0f172a;color:#fff;line-height:1.6;}
+    header {position:sticky;top:0;background:#0f172a;border-bottom:1px solid #1e293b;z-index:10;}
+    header .container {max-width:1100px;margin:auto;display:flex;justify-content:space-between;align-items:center;padding:1rem;}
+    nav a {color:#cbd5e1;margin-left:1rem;text-decoration:none;}
+    nav a:hover {color:#fff;}
+    .btn {background:#06b6d4;color:#fff;padding:0.7rem 1.2rem;border-radius:9999px;border:none;cursor:pointer;}
+    .btn.secondary {background:#334155;}
+    section {max-width:1100px;margin:auto;padding:4rem 1rem;}
+    h1,h2,h3 {margin-bottom:1rem;}
+    .grid {display:grid;gap:1.5rem;}
+    .grid-2 {grid-template-columns:repeat(auto-fit,minmax(280px,1fr));}
+    .card {background:#1e293b;border:1px solid #334155;border-radius:1rem;padding:1.5rem;}
+    .beneficios li {margin-bottom:0.5rem;}
+    footer {border-top:1px solid #1e293b;padding:1rem;text-align:center;font-size:0.9rem;color:#94a3b8;}
+    .cta {background:linear-gradient(to right,#06b6d4,#2563eb);border-radius:1.5rem;padding:2rem;color:#fff;text-align:center;}
+    input,textarea {width:100%;padding:0.8rem;border-radius:0.8rem;border:1px solid #334155;background:#0f172a;color:#fff;}
+    label {font-size:0.9rem;margin-bottom:0.3rem;display:block;}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div><strong>ISNX2</strong></div>
+      <nav>
+        <a href="#servicios">Servicios</a>
+        <a href="#beneficios">Beneficios</a>
+        <a href="#testimonios">Testimonios</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <button class="btn" onclick="window.open('https://wa.me/593XXXXXXXXX?text=Hola%20ISNX2%2C%20quiero%20agendar%20mantenimiento')">WhatsApp</button>
+    </div>
+  </header>
+
+  <section id="home" style="text-align:center;">
+    <h1>Optimiza y protege tu computadora con <span style="color:#06b6d4;">ISNX2</span></h1>
+    <p>Mantenimiento, seguridad y rendimiento para que tu equipo trabaje como nuevo.</p>
+    <div style="margin-top:1.5rem;">
+      <button class="btn" onclick="window.open('https://wa.me/593XXXXXXXXX?text=Hola%20ISNX2%2C%20quiero%20agendar%20mantenimiento')">Solicitar cita</button>
+      <button class="btn secondary" onclick="document.getElementById('servicios').scrollIntoView({behavior:'smooth'})">Conócenos</button>
+    </div>
+  </section>
+
+  <section id="servicios">
+    <h2>Servicios</h2>
+    <div class="grid grid-2">
+      <div class="card"><h3>Mantenimiento preventivo</h3><p>Limpieza profunda, actualización y optimización del sistema.</p></div>
+      <div class="card"><h3>Seguridad informática</h3><p>Protección contra virus, malware y pérdida de información.</p></div>
+      <div class="card"><h3>Mejora de rendimiento</h3><p>Ajustes de hardware y software para más velocidad.</p></div>
+      <div class="card"><h3>Respaldo y recuperación</h3><p>Protege tus archivos y recupera datos cuando más importa.</p></div>
+    </div>
+  </section>
+
+  <section id="beneficios">
+    <h2>Beneficios</h2>
+    <ul class="beneficios">
+      <li>✅ Tu PC más rápida y segura</li>
+      <li>✅ Menos fallas, más productividad</li>
+      <li>✅ Protección de tus datos personales</li>
+      <li>✅ Atención confiable y personalizada</li>
+    </ul>
+  </section>
+
+  <section id="testimonios">
+    <h2>Lo que dicen nuestros clientes</h2>
+    <div class="grid grid-2">
+      <div class="card">
+        ⭐⭐⭐⭐⭐
+        <p>“Mi laptop estaba lenta y ahora funciona como nueva. 100% recomendado.”</p>
+        <small>— Andrea, Quito</small>
+      </div>
+      <div class="card">
+        ⭐⭐⭐⭐⭐
+        <p>“Recuperaron documentos importantes que pensé perdidos. Excelente servicio.”</p>
+        <small>— Carlos, Cumbayá</small>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <h3>Agenda tu mantenimiento hoy</h3>
+    <p>Asegura el futuro de tu computadora con soporte experto.</p>
+    <button class="btn" onclick="window.open('https://wa.me/593XXXXXXXXX?text=Hola%20ISNX2%2C%20quiero%20agendar%20mantenimiento')">Hablar por WhatsApp</button>
+  </section>
+
+  <section id="contacto">
+    <h2>Contacto</h2>
+    <p>Quito – Atención con cita previa. También atendemos emergencias.</p>
+    <div class="grid grid-2">
+      <form class="card" onsubmit="enviarWhatsApp(event)">
+        <label for="nombre">Nombre</label>
+        <input type="text" id="nombre" placeholder="Tu nombre">
+        <label for="correo">Correo</label>
+        <input type="email" id="correo" placeholder="tunombre@correo.com">
+        <label for="mensaje">Mensaje</label>
+        <textarea id="mensaje" rows="5" placeholder="Cuéntanos qué necesitas"></textarea>
+        <button class="btn" type="submit">Enviar por WhatsApp</button>
+      </form>
+      <div class="card">
+        <iframe style="width:100%;height:300px;border:0;border-radius:1rem;" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3988.833321693629!2d-78.467838!3d-0.180653!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMMKwMTAnNTAuNCJTIDc4wrAyOCcwNC4yIlc!5e0!3m2!1ses!2sec!4v1700000000000"></iframe>
+      </div>
+    </div>
+    <p style="color:#94a3b8;font-size:0.9rem;margin-top:1rem;">📍 Quito • Lun–Vie: 09:00–18:00 • Sáb: 10:00–14:00 • Emergencias por WhatsApp</p>
+  </section>
+
+  <footer>
+    <p>© 2025 ISNX2 – Todos los derechos reservados. | <a href="#servicios" style="color:#06b6d4;">Servicios</a> | <a href="#contacto" style="color:#06b6d4;">Contacto</a></p>
+  </footer>
+
+  <script>
+    function enviarWhatsApp(e){
+      e.preventDefault();
+      const nombre=document.getElementById('nombre').value;
+      const correo=document.getElementById('correo').value;
+      const mensaje=document.getElementById('mensaje').value;
+      const text=encodeURIComponent(`Hola ISNX2, soy ${nombre}. Mi correo es ${correo}. %0A%0A${mensaje}`);
+      window.open(`https://wa.me/593XXXXXXXXX?text=${text}`,"_blank");
+    }
+  </script>
+</body>
+</html>
